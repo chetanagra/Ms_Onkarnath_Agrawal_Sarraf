@@ -1,97 +1,97 @@
 {
-  "updated": "2026-12-02 03:10 IST",
-  "timestamp": "2026-12-01T21:40:14.029Z",
+  "updated": "2026-12-02 16:31 IST",
+  "timestamp": "2026-12-02T11:01:04.227Z",
   "source": "Metals.dev (MCX INR/g)",
   "items": [
     {
       "key": "gold_14k_basic",
       "label": "14 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 72738.17,
-      "sell": 72738.17
+      "buy": 73645.83,
+      "sell": 73645.83
     },
     {
       "key": "gold_18k_basic",
       "label": "18 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 93520.50,
-      "sell": 93520.50
+      "buy": 94687.50,
+      "sell": 94687.50
     },
     {
       "key": "gold_20k_basic",
       "label": "20 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 103911.67,
-      "sell": 103911.67
+      "buy": 105208.33,
+      "sell": 105208.33
     },
     {
       "key": "gold_22k_basic",
       "label": "22 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 114302.83,
-      "sell": 114302.83
+      "buy": 115729.16,
+      "sell": 115729.16
     },
     {
       "key": "gold_9k_basic",
       "label": "9 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 46760.25,
-      "sell": 46760.25
+      "buy": 47343.75,
+      "sell": 47343.75
     },
     {
       "key": "gold_99_50_cash",
       "label": "GOLD 99.50 CASH BHAV",
       "unit": "10 g",
-      "raw_base": 124070.53,
-      "mid": 131514.76,
-      "buy": 131186,
-      "sell": 131844
+      "raw_base": 125618.75,
+      "mid": 133155.88,
+      "buy": 132823,
+      "sell": 133489
     },
     {
       "key": "gold_max",
       "label": "GOLD MAX (MCX GOLD)",
       "unit": "10 g",
-      "buy": 124694.00,
-      "sell": 124694.00
+      "buy": 126250.00,
+      "sell": 126250.00
     },
     {
       "key": "gold_99_50_rtgs",
       "label": "GOLD 99.50 RTGS BHAV",
       "unit": "10 g",
-      "raw_base": 124070.53,
-      "mid": 129033.35,
-      "buy": 128646,
-      "sell": 129420
+      "raw_base": 125618.75,
+      "mid": 130643.50,
+      "buy": 130252,
+      "sell": 131035
     },
     {
       "key": "silver_999_cash",
       "label": "SILVER 999 SILCUT CASH BHAV",
       "unit": "1 kg",
-      "raw_base": 153222.52,
-      "mid": 157819.20,
-      "buy": 157346,
-      "sell": 158293
+      "raw_base": 155398.45,
+      "mid": 160060.40,
+      "buy": 159580,
+      "sell": 160541
     },
     {
       "key": "silver_max",
       "label": "SILVER MAX (MCX SILVER)",
       "unit": "1 kg",
-      "buy": 153375.90,
-      "sell": 153375.90
+      "buy": 155554.00,
+      "sell": 155554.00
     },
     {
       "key": "silver_refinery",
       "label": "SILVER REFINERY 99 PLUS CASH BHAV",
       "unit": "1 kg",
-      "buy": 151842,
-      "sell": 151842
+      "buy": 153998,
+      "sell": 153998
     },
     {
       "key": "silver_999_rtgs",
       "label": "SILVER SILCUT 999 RTGS BHAV",
       "unit": "1 kg",
-      "buy": 157977,
-      "sell": 157977
+      "buy": 160221,
+      "sell": 160221
     }
   ]
 }
