@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 19:25 IST",
-  "timestamp": "2026-12-07T13:54:14.000Z",
+  "updated": "2026-12-08 07:54 IST",
+  "timestamp": "2026-12-08T02:23:02.692Z",
   "source": "Metals.dev (MCX INR/g)",
   "items": [
     {
@@ -51,8 +51,8 @@
       "key": "gold_max",
       "label": "GOLD MAX (MCX GOLD)",
       "unit": "10 g",
-      "buy": 130531.01,
-      "sell": 130531.01
+      "buy": 130531.00,
+      "sell": 130531.00
     },
     {
       "key": "gold_99_50_rtgs",
@@ -67,8 +67,8 @@
       "key": "silver_999_cash",
       "label": "SILVER 999 SILCUT CASH BHAV",
       "unit": "1 kg",
-      "raw_base": 161419.42,
-      "mid": 166262.00,
+      "raw_base": 161419.32,
+      "mid": 166261.90,
       "buy": 165763,
       "sell": 166761
     },
@@ -76,8 +76,8 @@
       "key": "silver_max",
       "label": "SILVER MAX (MCX SILVER)",
       "unit": "1 kg",
-      "buy": 161581.00,
-      "sell": 161581.00
+      "buy": 161580.90,
+      "sell": 161580.90
     },
     {
       "key": "silver_refinery",
