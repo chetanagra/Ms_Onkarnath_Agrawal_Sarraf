@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08 07:54 IST",
-  "timestamp": "2026-12-08T02:23:02.692Z",
+  "updated": "2026-12-08 20:13 IST",
+  "timestamp": "2026-12-08T14:41:03.460Z",
   "source": "Metals.dev (MCX INR/g)",
   "items": [
     {
       "key": "gold_14k_basic",
       "label": "14 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 76143.09,
-      "sell": 76143.09
+      "buy": 76143.08,
+      "sell": 76143.08
     },
     {
       "key": "gold_18k_basic",
@@ -21,22 +21,22 @@
       "key": "gold_20k_basic",
       "label": "20 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 108775.84,
-      "sell": 108775.84
+      "buy": 108775.83,
+      "sell": 108775.83
     },
     {
       "key": "gold_22k_basic",
       "label": "22 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 119653.42,
-      "sell": 119653.42
+      "buy": 119653.41,
+      "sell": 119653.41
     },
     {
       "key": "gold_9k_basic",
       "label": "9 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 48949.13,
-      "sell": 48949.13
+      "buy": 48949.12,
+      "sell": 48949.12
     },
     {
       "key": "gold_99_50_cash",
@@ -58,8 +58,8 @@
       "key": "gold_99_50_rtgs",
       "label": "GOLD 99.50 RTGS BHAV",
       "unit": "10 g",
-      "raw_base": 129878.35,
-      "mid": 135073.48,
+      "raw_base": 129878.34,
+      "mid": 135073.47,
       "buy": 134668,
       "sell": 135479
     },
@@ -67,8 +67,8 @@
       "key": "silver_999_cash",
       "label": "SILVER 999 SILCUT CASH BHAV",
       "unit": "1 kg",
-      "raw_base": 161419.32,
-      "mid": 166261.90,
+      "raw_base": 161419.52,
+      "mid": 166262.11,
       "buy": 165763,
       "sell": 166761
     },
@@ -76,8 +76,8 @@
       "key": "silver_max",
       "label": "SILVER MAX (MCX SILVER)",
       "unit": "1 kg",
-      "buy": 161580.90,
-      "sell": 161580.90
+      "buy": 161581.10,
+      "sell": 161581.10
     },
     {
       "key": "silver_refinery",
@@ -90,8 +90,8 @@
       "key": "silver_999_rtgs",
       "label": "SILVER SILCUT 999 RTGS BHAV",
       "unit": "1 kg",
-      "buy": 166428,
-      "sell": 166428
+      "buy": 166429,
+      "sell": 166429
     }
   ]
 }
