@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-12 01:24 IST",
-  "timestamp": "2026-12-11T19:54:15.142Z",
+  "updated": "2026-12-12 11:29 IST",
+  "timestamp": "2026-12-12T05:59:03.568Z",
   "source": "Metals.dev (MCX INR/g)",
   "items": [
     {
       "key": "gold_14k_basic",
       "label": "14 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 74564.58,
-      "sell": 74564.58
+      "buy": 74564.59,
+      "sell": 74564.59
     },
     {
       "key": "gold_18k_basic",
@@ -51,8 +51,8 @@
       "key": "gold_max",
       "label": "GOLD MAX (MCX GOLD)",
       "unit": "10 g",
-      "buy": 127825.00,
-      "sell": 127825.00
+      "buy": 127825.01,
+      "sell": 127825.01
     },
     {
       "key": "gold_99_50_rtgs",
