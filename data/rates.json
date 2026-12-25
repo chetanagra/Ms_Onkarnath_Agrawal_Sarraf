@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 00:32 IST",
-  "timestamp": "2026-12-24T19:01:13.806Z",
+  "updated": "2026-12-25 16:23 IST",
+  "timestamp": "2026-12-25T10:53:13.418Z",
   "source": "Metals.dev (MCX INR/g)",
   "items": [
     {
@@ -14,22 +14,22 @@
       "key": "gold_18k_basic",
       "label": "18 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 94050.01,
-      "sell": 94050.01
+      "buy": 94050.00,
+      "sell": 94050.00
     },
     {
       "key": "gold_20k_basic",
       "label": "20 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 104500.01,
-      "sell": 104500.01
+      "buy": 104500.00,
+      "sell": 104500.00
     },
     {
       "key": "gold_22k_basic",
       "label": "22 K GOLD BASIC PRICE (GST & MAKING EXTRA)",
       "unit": "10 g",
-      "buy": 114950.01,
-      "sell": 114950.01
+      "buy": 114950.00,
+      "sell": 114950.00
     },
     {
       "key": "gold_9k_basic",
@@ -42,8 +42,8 @@
       "key": "gold_99_50_cash",
       "label": "GOLD 99.50 CASH BHAV",
       "unit": "10 g",
-      "raw_base": 124773.01,
-      "mid": 132259.39,
+      "raw_base": 124773.00,
+      "mid": 132259.38,
       "buy": 131929,
       "sell": 132590
     },
@@ -51,15 +51,15 @@
       "key": "gold_max",
       "label": "GOLD MAX (MCX GOLD)",
       "unit": "10 g",
-      "buy": 125400.01,
-      "sell": 125400.01
+      "buy": 125400.00,
+      "sell": 125400.00
     },
     {
       "key": "gold_99_50_rtgs",
       "label": "GOLD 99.50 RTGS BHAV",
       "unit": "10 g",
-      "raw_base": 124773.01,
-      "mid": 129763.93,
+      "raw_base": 124773.00,
+      "mid": 129763.92,
       "buy": 129375,
       "sell": 130153
     },
